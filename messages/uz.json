@@ -1,0 +1,553 @@
+{
+  "nav": {
+    "main": "Asosiy menyu",
+    "overview": "Umumiy köriniş",
+    "venue": "Makon",
+    "skip": "Asosiy qismga ötiş",
+    "collapse": "Menyuni yiğiş",
+    "expand": "Menyuni ochish",
+    "settings": "Sozlamalar"
+  },
+  "theme": {
+    "label": "Mavzu",
+    "system": "Tizim böyiça",
+    "light": "Kunduzgi",
+    "dark": "Tungi"
+  },
+  "dates": {
+    "dayMonth": "{day}-{month}",
+    "months": {
+      "0": "yan",
+      "1": "fev",
+      "2": "mar",
+      "3": "apr",
+      "4": "may",
+      "5": "iyn",
+      "6": "iyl",
+      "7": "avg",
+      "8": "sen",
+      "9": "okt",
+      "10": "noy",
+      "11": "dek"
+    },
+    "weekdays": {
+      "0": "Yak",
+      "1": "Duş",
+      "2": "Seş",
+      "3": "Çor",
+      "4": "Pay",
+      "5": "Jum",
+      "6": "Şan"
+    }
+  },
+  "overview": {
+    "title": "Umumiy köriniş",
+    "range": "{year}, {start} – {end}, bronlar ulanmaguncha namuna maʼlumotlar",
+    "periodLabel": "Davr",
+    "period": "{count} kun",
+    "showAs": "Körinişi",
+    "charts": "Grafiklar",
+    "table": "Jadval",
+    "kpi": {
+      "bookings": "Bronlar",
+      "revenue": "Tuşum",
+      "guests": "Mehmonlar",
+      "noShowRate": "Kelmaganlar ulişi"
+    },
+    "vsPrevious": "oldingi {count} kunda {value} edi",
+    "points": "{value} f. p.",
+    "money": "{value} mln söm",
+    "weekOf": "{date} dan boşlanğan hafta",
+    "bookings": {
+      "title": "Bronlar",
+      "legend": "Şartli belgilar",
+      "yesterday": "Keça",
+      "last7": "Sönggi 7 kun",
+      "latestWeek": "Sönggi hafta",
+      "earlier": "Avvalroq",
+      "tip": "{count} ta bron",
+      "summary": "Örtaça {unit, select, week {haftasiga} other {kuniga}} <b>{average}</b> ta bron",
+      "averageLegend": "Örtaça"
+    },
+    "revenue": {
+      "title": "Tuşum",
+      "summary": "Eng yaxşi {unit, select, week {hafta} other {kun}}: <b>{when}</b>, <b>{value} mln söm</b>",
+      "axis": "Mln söm"
+    },
+    "guests": {
+      "title": "Mehmonlar",
+      "split": "Doimiy mehmonlar {returning}, yangilar {fresh}",
+      "returning": "Doimiy",
+      "new": "Yangi",
+      "noShows": "Hafta kunlari böyiça kelmaganlar",
+      "summary": "Mehmonlarning <b>{share}</b> qayta keldi",
+      "noShowsSummary": "Eng köp kelmaganlar: {day}, {rate}"
+    },
+    "occupancy": {
+      "title": "Stollar bandligi",
+      "hint": "Aniq qiymatni körish uçun katakka olib boring",
+      "cell": "{day}, {from}:00 dan {to}:00 gaça, stollarning {percent}% band",
+      "summary": "Eng gavjum: <b>{day}, {hour}:00</b>, stollarning {percent}% band. Sönggi {count} kun"
+    },
+    "figures": {
+      "label": "Maʼlumotlar jadvalda",
+      "day": "Kun",
+      "week": "Hafta boşi",
+      "bookings": "Bronlar",
+      "revenue": "Tuşum, mln söm",
+      "returning": "Doimiy mehmonlar",
+      "new": "Yangi mehmonlar",
+      "noShows": "Kelmaganlar"
+    },
+    "verdict": {
+      "good": "yaxşiroq",
+      "watch": "taxminan şunday",
+      "bad": "yomonroq"
+    },
+    "legend": {
+      "noShowGood": "5% dan kam",
+      "noShowWatch": "5–7%",
+      "noShowBad": "7% dan köp",
+      "occEmpty": "30% dan kam, böş",
+      "occWatch": "30–60% yoki 90% dan köp",
+      "occGood": "60–90%, yaxşi"
+    }
+  },
+  "venue": {
+    "title": "Makon",
+    "zonesLabel": "Zonalar",
+    "zones": {
+      "hall": "Asosiy zal",
+      "terrace": "Terrasa",
+      "vip": "VIP xona",
+      "extra": "{number}-zona",
+      "bar": "Bar zonasi"
+    },
+    "size": "{width}×{length} m",
+    "addZone": "Zona qöşiş",
+    "zoneAdded": "{name} qöşildi. Unga nom bering va öngda ölçamini kiriting.",
+    "undo": "Bekor qiliş",
+    "redo": "Qaytariş",
+    "draft": "Çop etilmagan özgarişlar bor",
+    "published": "Çop etilgan",
+    "publish": "Eʼlon qiliş",
+    "publishedToast": "Eʼlon qilindi. Mehmonlar bron qilganda şu sxemani köradi.",
+    "catalog": {
+      "roundTable": {
+        "label": "Dumaloq stol",
+        "meta": "2 örin"
+      },
+      "squareTable": {
+        "label": "Kvadrat stol",
+        "meta": "4 örin"
+      },
+      "longTable": {
+        "label": "Uzun stol",
+        "meta": "6 örin"
+      },
+      "chair": {
+        "label": "Stul",
+        "meta": "Bitta örin"
+      },
+      "sofa": {
+        "label": "Divan",
+        "meta": "2,2 m"
+      },
+      "bar": {
+        "label": "Bar peştaxtasi",
+        "meta": "3 m"
+      },
+      "pendantLamp": {
+        "label": "Osma çiroq",
+        "meta": "Şiftdan osiladi"
+      },
+      "floorLamp": {
+        "label": "Töşer",
+        "meta": "Böyi 1,7 m"
+      },
+      "plant": {
+        "label": "Ösimlik",
+        "meta": "Tuvakda, 1,1 m"
+      },
+      "partition": {
+        "label": "Töşiq",
+        "meta": "Balandligi 1,4 m"
+      }
+    },
+    "added": "{item} zal örtasiga qöşildi. Uni joyiga sudrang.",
+    "shortcuts": "Tanlangan buyum uçun tugmalar",
+    "move": "Suriş",
+    "turn": "Buriş",
+    "remove": "Öçiriş",
+    "roomLayer": "Xona",
+    "items": {
+      "table": "{label}-stol",
+      "chair": "Stul",
+      "sofa": "Divan",
+      "bar": "Bar peştaxtasi",
+      "partition": "Töşiq",
+      "plant": "Ösimlik",
+      "pendantLamp": "Osma çiroq",
+      "floorLamp": "Töşer"
+    },
+    "seats": "{count} örin",
+    "deleted": "{item} öçirildi. Bekor qiliş uni qaytaradi.",
+    "sceneLabel": "3D sxema: {zone}",
+    "viewLabel": "Köriniş",
+    "view3d": "3D",
+    "viewTop": "Yuqoridan",
+    "turnLeft": "Çapga buriş",
+    "turnRight": "Öngga buriş",
+    "zoomIn": "Yaqinlaştiriş",
+    "zoomOut": "Uzoqlaştiriş",
+    "fit": "Butun zalni körsatiş",
+    "dims": "{width} × {length} m, devorlar {height} m",
+    "dimsOpen": "{width} × {length} m, oçiq havoda",
+    "hintEdit": "Buyumni suriş uçun uni sudrang. Körinişni buriş uçun böş joyni sudrang.",
+    "loading": "3D sxema yuklanmoqda",
+    "room": {
+      "subtitle": "Xona ölçami, pol va devorlar",
+      "width": "Eni, m",
+      "length": "Uzunligi, m",
+      "walls": "Devorlar, m",
+      "floor": "Pol",
+      "floors": {
+        "oak": "Eman taxta",
+        "walnut": "Yonğoq taxta",
+        "terrazzo": "Terrasso",
+        "concrete": "Beton",
+        "tile": "Şaxmat kafel",
+        "carpet": "Gilam"
+      },
+      "wallColor": "Devor rangi",
+      "custom": "Boşqa rang",
+      "grid": "1 m lik törni körsatiş",
+      "snap": "10 sm qadam bilan"
+    },
+    "item": {
+      "close": "Yopiş",
+      "tableNumber": "Stol raqami",
+      "shape": "Şakli",
+      "shapes": {
+        "round": "Dumaloq",
+        "square": "Kvadrat",
+        "long": "Uzun"
+      },
+      "seats": "Örinlar",
+      "fewer": "Bitta örin kam",
+      "more": "Bitta örin köp",
+      "width": "Eni, m",
+      "diameter": "Diametri, m",
+      "depth": "Çuqurligi, m",
+      "fromLeft": "Çap devordan, m",
+      "fromBack": "Orqa devordan, m",
+      "turn": "Buriliş, daraja",
+      "turnLeft": "15 daraja çapga buriş",
+      "turnRight": "15 daraja öngga buriş",
+      "tableColor": "Stol rangi",
+      "shadeColor": "Abajur rangi",
+      "leafColor": "Barg rangi",
+      "color": "Rang",
+      "chairColor": "Stullar rangi",
+      "custom": "Boşqa rang",
+      "bookable": "Mehmonlar onlayn bron qilganda şu stolni tanlay oladi",
+      "bookableShort": "Onlayn bron qiliş mumkin",
+      "staffOnly": "Faqat xodimlar ötqazadi",
+      "decor": "Bezak, bron qilinmaydi",
+      "light": "Yoruğlik",
+      "lights": {
+        "warm": "Iliq",
+        "neutral": "Neytral",
+        "cool": "Sovuq"
+      },
+      "duplicate": "Nusxa oliş",
+      "delete": "Öçiriş",
+      "turnShort": "Buriş",
+      "moreSettings": "Boşqa sozlamalar",
+      "moreTable": "Ölçam, aniq joy, ranglar",
+      "moreDecor": "Ölçam va aniq joy"
+    },
+    "subtitle": "{name}, {zones} ta zona, {tables} ta stol, {seats} ta örin",
+    "library": "Kutubxona",
+    "addItems": "Qöşish",
+    "inThisZone": "Şu zonada",
+    "addHint": "Buyumni bosing, u {zone} örtasida paydo böladi. Keyin uni joyiga suring.",
+    "groups": {
+      "tables": "Stollar",
+      "seating": "Örindiqlar",
+      "barWalls": "Bar va devorlar",
+      "lighting": "Yoritiş",
+      "decor": "Bezak"
+    },
+    "hideLibrary": "Kutubxonani yaşiriş",
+    "hideDetails": "Xususiyatlarni yaşiriş",
+    "details": "Xususiyatlar",
+    "focus": "Panellarni yaşirib, rejaga eʼtibor berish",
+    "unfocus": "Panellarni körsatiş",
+    "panelLabel": "Panel",
+    "summaryTab": "Xulosa",
+    "roomTab": "Xona",
+    "backToSummary": "Xulosaga qaytiş",
+    "zoneName": "Zona nomi",
+    "cameraLabel": "Kamera",
+    "summary": {
+      "tables": "Stollar",
+      "seats": "Örinlar",
+      "zones": "Zonalar",
+      "checklist": "Tekşiruv",
+      "allGood": "Hammasi joyida",
+      "toFix": "Tuzatiş kerak: {count}",
+      "tight": "{zone}: {a} va {b} stollar orasida ötiş uçun atigi {cm} sm bor",
+      "overlap": "{zone}: {a} va {b} stollar bir-biriga kirib ketgan",
+      "roomOk": "Har bir stol atrofida yöl bor",
+      "labelsBad": "Baʼzi stollarda raqam yöq yoki takrorlangan",
+      "labelsOk": "Har bir stolning öz raqami bor",
+      "emptyBad": "Hali stol yöq: {names}",
+      "emptyOk": "Har bir zonada stol bor",
+      "unpublished": "Özgarişlar hali çop etilmagan",
+      "publishedOk": "Mehmonlar eng söngi rejani körmoqda",
+      "problem": "Muammo",
+      "done": "Tayyor",
+      "show": "Körsatiş",
+      "open": "Oçiş",
+      "zoneMeta": "{tables} ta stol, {lamps} ta çiroq, {other} ta boşqa buyum",
+      "sizesTitle": "Stol ölçamlari",
+      "sizeNote": "Eng köp stol {size} kişilik",
+      "noTables": "Hali stol yöq",
+      "sizes": {
+        "two": "2 örin",
+        "four": "3–4 örin",
+        "six": "5–6 örin",
+        "large": "7+ örin"
+      },
+      "sizeShort": {
+        "two": "2",
+        "four": "3–4",
+        "six": "5–6",
+        "large": "7 va undan köp"
+      },
+      "tableCount": "{count} ta stol",
+      "onlineTitle": "Onlayn bron",
+      "online": "Mehmonlar {total} ta stoldan <b>{tables}</b> tasini tanlay oladi, {seats} ta örin",
+      "onlineNote": "Qolgan stollarga mehmonlarni xodimlar ötqazadi. Har bir stolda özgartiriladi."
+    },
+    "empty": {
+      "title": "Muassasangizni sozlang",
+      "body": "Törtta qisqa savolga javob bering, biz xonalar va stollarni çizib beramiz. Keyin hammasini özgartiriş mumkin.",
+      "start": "Sozlaşni boşlaş",
+      "sample": "Namuna rejadan foydalaniş"
+    },
+    "setup": {
+      "title": "Muassasani sozlaş",
+      "later": "Keyinroq tugatiş",
+      "stepsLabel": "Sozlaş qadamlari",
+      "step": "{n}-qadam",
+      "stepOf": "{n}-qadam, jami 4",
+      "steps": {
+        "restaurant": "Restoran",
+        "zones": "Zonalar",
+        "rooms": "Ölçamlar",
+        "tables": "Stollar"
+      },
+      "back": "Orqaga",
+      "continue": "Davom etiş",
+      "create": "Muassasani yaratiş",
+      "nameTitle": "Restoraningiz nomi nima?",
+      "nameBody": "Mehmonlar bu nomni bron qilayotganda köradi. Keyin özgartiriş mumkin.",
+      "name": "Restoran nomi",
+      "placeLabel": "Muassasa turi",
+      "places": {
+        "cafe": {
+          "label": "Kafe",
+          "meta": "Kiçik stollar, qisqa taşriflar"
+        },
+        "restaurant": {
+          "label": "Restoran",
+          "meta": "Turli stollar, tuşlik va keçki ovqat"
+        },
+        "banquet": {
+          "label": "Banket zali",
+          "meta": "Uzun stollar, tadbirlar va bayramlar"
+        }
+      },
+      "zonesTitle": "Mehmonlar qayerda ötiradi?",
+      "zonesBody": "Har bir zona öz rejasiga ega böladi. Kamida bittasini tanlang.",
+      "zoneMeta": {
+        "hall": "Içkaridagi örinlar, muassasaning yuragi",
+        "terrace": "Oçiq havoda, köpinça mavsumiy",
+        "vip": "Guruhlar va tadbirlar uçun alohida xona",
+        "bar": "Baland stollar va peştaxta yonidagi örinlar"
+      },
+      "zonesMore": "Yana zona kerakmi, masalan ikkinçi qavat? Keyin muharrirda «Zona qöşiş» tugmasi bilan qöşing.",
+      "roomsTitle": "Har bir zona qança katta?",
+      "roomsBody": "Devordan devorgaça ölçang. Yaxlit sonlar yetarli, keyin aniqlaştiriş mumkin.",
+      "zonePick": "Zona",
+      "walls": "Devorlar",
+      "indoor": "Içkarida, devorlar 3 m",
+      "openAir": "Oçiq havo",
+      "tablesTitle": "Stollarni qöşing",
+      "tablesBody": "Har biridan nechta kerakligini ayting. Biz ularni qatorlab qöyamiz, muharrirda istalgan joyga surasiz.",
+      "types": {
+        "two": {
+          "label": "2 kişilik dumaloq stol",
+          "meta": "Diametri 80 sm"
+        },
+        "four": {
+          "label": "4 kişilik kvadrat stol",
+          "meta": "90 × 90 sm"
+        },
+        "six": {
+          "label": "6 kişilik uzun stol",
+          "meta": "180 × 90 sm"
+        }
+      },
+      "fewer": "Bittaga kam: {type}",
+      "more": "Bittaga köp: {type}",
+      "overflow": "{width} × {length} m ga yöllari bilan {wanted} ta stoldan faqat {placed} tasi siğadi. Xonani kattalaştiring yoki baʼzi stollarni olib taşlang.",
+      "preview": "Oldindan körish",
+      "guestView": "Mehmonlar nimani köradi",
+      "bookingPage": "Bron sahifasi",
+      "bookAt": "Stol bron qiliş:",
+      "chooseTime": "Vaqtni tanlang",
+      "yourZones": "Zonalaringiz",
+      "zoneCount": "{count} ta zona",
+      "tablesSeats": "{tables} ta stol, {seats} ta örin",
+      "noteName": "Nom va muassasa turi bron sahifasining tepasida turadi.",
+      "noteZones": "Ölçamlar hozirça taxminiy. Ularni keyingi qadamda kiritasiz.",
+      "noteRoom": "Masştabda çizilgan. Uzuq çiziq oçiq havodagi zonani bildiradi.",
+      "noteTables": "Soyali halqalar stullar turadigan joyni körsatadi. Hammasi özgartiriladi.",
+      "planLabel": "{zone} rejasi, masştabda"
+    },
+    "moreItems": "Yana buyumlar",
+    "fewerItems": "Buyumlarni yaşiriş",
+    "moreItemsMeta": "Örindiqlar, bar, devorlar, yoritiş, bezak",
+    "otherItems": "Boşqa buyumlar",
+    "otherItemsMeta": "{count, plural, other {# ta buyum}}: örindiqlar, yoritiş, bezak",
+    "keys": {
+      "all": "Barça tugmalar",
+      "title": "Siçqonça va klaviatura",
+      "body": "Tugmalar butun sahifada işlaydi, faqat maydonga matn yozayotganda emas",
+      "close": "Yopiş",
+      "mouse": "Siçqonça",
+      "keyboard": "Klaviatura",
+      "pan": "Körinişni suriş",
+      "panMouse": "Körinişni suriş",
+      "flyTo": "Buyumga yaqinlaşiş, böş polda esa butun xonani körsatiş",
+      "deselectClick": "Böş polni bosiş tanlovni bekor qiladi",
+      "move": "Tanlangan buyumni 10 sm suriş",
+      "moveFar": "1 m suriş",
+      "remove": "Tanlangan buyumni öçiriş",
+      "deselect": "Tanlovni bekor qiliş",
+      "turnCamera": "Körinişni buriş",
+      "zoom": "Yaqinlaştiriş va uzoqlaştiriş",
+      "undo": "Bekor qiliş",
+      "redo": "Qaytariş",
+      "panels": "Yon panellarni yaşiriş yoki körsatiş",
+      "focusMode": "Fokus rejimi",
+      "names": {
+        "space": "Probel",
+        "drag": "tortiş",
+        "rightDrag": "öng tugma",
+        "middleDrag": "ğildirak",
+        "doubleClick": "ikki marta bosiş",
+        "click": "bosiş"
+      }
+    }
+  },
+  "settings": {
+    "open": "Sozlamalarni oçiş",
+    "role": "Menejer",
+    "language": "Til",
+    "signOut": "Çiqiş",
+    "all": "Sozlamalar",
+    "allMeta": "Hisob, jamoa, afzalliklar",
+    "page": {
+      "title": "Sozlamalar",
+      "subtitle": "Hisobingiz, jamoangiz va ubook qanday körinişi hamda xabar beriş usuli",
+      "sections": "Sozlamalar bölimlari",
+      "account": "Hisob",
+      "accountMeta": "Profil, parol, qurilmalar",
+      "team": "Jamoa va rollar",
+      "teamMeta": "{count} kişi",
+      "prefs": "Afzalliklar",
+      "prefsMeta": "Til, mavzu, bildirişnomalar",
+      "profile": "Profil",
+      "profileBody": "Jamoa siz özgartirgan bronlar yonida şu ismni köradi",
+      "fullName": "Ism va familiya",
+      "phone": "Telefon",
+      "email": "Elektron poçta",
+      "password": "Parol",
+      "passwordBody": "Uni boşqa birov bilişi mumkin bölsa, almaştiring",
+      "changePassword": "Parolni almaştiriş",
+      "currentPassword": "Joriy parol",
+      "newPassword": "Yangi parol",
+      "newHint": "Kamida 8 ta belgi",
+      "repeatPassword": "Yangi parolni takrorlang",
+      "updatePassword": "Parolni yangilaş",
+      "cancel": "Bekor qiliş",
+      "invite": "Xodimni taklif qiliş",
+      "inviteBody": "U havola bilan xat oladi",
+      "role": "Rol",
+      "sendInvite": "Taklif yuboriş",
+      "inviteBad": "name@example.com kabi manzil kiriting",
+      "invited": "Taklif yuborildi: {email}",
+      "teamTitle": "Jamoa",
+      "you": "(siz)",
+      "invitedStatus": "Taklif qilingan, hali kirmagan",
+      "roleFor": "Rol: {name}",
+      "roleChanged": "{name}: endi {role}",
+      "rolesTitle": "Har bir rol nima qila oladi",
+      "roles": {
+        "manager": "Menejer",
+        "host": "Xostes",
+        "waiter": "Ofitsiant"
+      },
+      "roleText": {
+        "manager": "Hammasi: muassasa rejasi, tahlil, jamoa va sozlamalar",
+        "host": "Bron qabul qiladi, mehmonlarni ötqazadi, zal rejasini köradi",
+        "waiter": "Bugungi stollarni va kim qayerda ötirganini köradi"
+      },
+      "look": "Til va köriniş",
+      "lookBody": "Faqat siz uçun. Mehmonlar tilni özlari tanlaydi",
+      "notifications": "Bildirişnomalar",
+      "notificationsBody": "{email} manziliga yuboriladi",
+      "notes": {
+        "booking": {
+          "label": "Yangi bron",
+          "meta": "Mehmon onlayn bron qilişi bilan"
+        },
+        "cancel": {
+          "label": "Bekor qiliş",
+          "meta": "Mehmon bronni bekor qilsa yoki köçirsa"
+        },
+        "noshow": {
+          "label": "Kelmaslik",
+          "meta": "Bron vaqtidan 20 daqiqa ötib ham stol böş tursa"
+        },
+        "daily": {
+          "label": "Ertalabki xulosa",
+          "meta": "Bugungi bronlar va mehmonlar soat 9:00 da"
+        }
+      },
+      "formats": "Sonlar va sanalar",
+      "formatsBody": "Pul, vaqt va taqvim butun panelda qanday körinişi",
+      "money": "Pul",
+      "short": "Qisqa",
+      "full": "Töliq",
+      "time": "Vaqt",
+      "h24": "24 soatlik",
+      "h12": "12 soatlik",
+      "date": "Sana",
+      "dayFirst": "Avval kun",
+      "monthFirst": "Avval oy",
+      "week": "Hafta boşlanadi",
+      "monday": "Duşanbadan",
+      "sunday": "Yakşanbadan",
+      "unsaved": "Saqlanmagan özgarişlar bor",
+      "discard": "Bekor qiliş",
+      "save": "Saqlaş",
+      "saved": "Sozlamalar saqlandi",
+      "sample": "Hisoblar ulanmaguncha namuna jamoa"
+    }
+  }
+}

@@ -1,0 +1,553 @@
+{
+  "nav": {
+    "main": "Main",
+    "overview": "Overview",
+    "venue": "Venue",
+    "skip": "Skip to content",
+    "collapse": "Collapse menu",
+    "expand": "Expand menu",
+    "settings": "Settings"
+  },
+  "theme": {
+    "label": "Theme",
+    "system": "System",
+    "light": "Light",
+    "dark": "Dark"
+  },
+  "dates": {
+    "dayMonth": "{day} {month}",
+    "months": {
+      "0": "Jan",
+      "1": "Feb",
+      "2": "Mar",
+      "3": "Apr",
+      "4": "May",
+      "5": "Jun",
+      "6": "Jul",
+      "7": "Aug",
+      "8": "Sep",
+      "9": "Oct",
+      "10": "Nov",
+      "11": "Dec"
+    },
+    "weekdays": {
+      "0": "Sun",
+      "1": "Mon",
+      "2": "Tue",
+      "3": "Wed",
+      "4": "Thu",
+      "5": "Fri",
+      "6": "Sat"
+    }
+  },
+  "overview": {
+    "title": "Overview",
+    "range": "{start} to {end} {year}, sample data until bookings are connected",
+    "periodLabel": "Period",
+    "period": "{count} days",
+    "showAs": "Show as",
+    "charts": "Charts",
+    "table": "Table",
+    "kpi": {
+      "bookings": "Bookings",
+      "revenue": "Revenue",
+      "guests": "Guests",
+      "noShowRate": "No-show rate"
+    },
+    "vsPrevious": "vs {value} in the previous {count} days",
+    "points": "{value} pts",
+    "money": "{value} mln so'm",
+    "weekOf": "Week of {date}",
+    "bookings": {
+      "title": "Bookings",
+      "legend": "Legend",
+      "yesterday": "Yesterday",
+      "last7": "Last 7 days",
+      "latestWeek": "Latest week",
+      "earlier": "Earlier",
+      "tip": "{count, plural, one {# booking} other {# bookings}}",
+      "summary": "On average <b>{average}</b> bookings a {unit, select, week {week} other {day}}",
+      "averageLegend": "Average"
+    },
+    "revenue": {
+      "title": "Revenue",
+      "summary": "Best {unit, select, week {week} other {day}}: <b>{when}</b>, <b>{value} mln so'm</b>",
+      "axis": "Million so'm"
+    },
+    "guests": {
+      "title": "Guests",
+      "split": "{returning} returning guests, {fresh} new",
+      "returning": "Returning",
+      "new": "New",
+      "noShows": "No-shows by weekday",
+      "summary": "<b>{share}</b> of guests came back",
+      "noShowsSummary": "Most no-shows on {day}: {rate}"
+    },
+    "occupancy": {
+      "title": "Table occupancy",
+      "hint": "Hover a cell for the exact figure",
+      "cell": "{day} {from}:00 to {to}:00, {percent}% of tables taken",
+      "summary": "Busiest at <b>{day}, {hour}:00</b>, when {percent}% of tables are taken. Last {count} days"
+    },
+    "figures": {
+      "label": "Figures as a table",
+      "day": "Day",
+      "week": "Week of",
+      "bookings": "Bookings",
+      "revenue": "Revenue, mln so'm",
+      "returning": "Returning guests",
+      "new": "New guests",
+      "noShows": "No-shows"
+    },
+    "verdict": {
+      "good": "better",
+      "watch": "about the same",
+      "bad": "worse"
+    },
+    "legend": {
+      "noShowGood": "Under 5%",
+      "noShowWatch": "5–7%",
+      "noShowBad": "Over 7%",
+      "occEmpty": "Under 30%, too empty",
+      "occWatch": "30–60% or over 90%",
+      "occGood": "60–90%, healthy"
+    }
+  },
+  "venue": {
+    "title": "Venue",
+    "zonesLabel": "Zones",
+    "zones": {
+      "hall": "Main hall",
+      "terrace": "Terrace",
+      "vip": "VIP room",
+      "extra": "Zone {number}",
+      "bar": "Bar area"
+    },
+    "size": "{width}×{length} m",
+    "addZone": "Add zone",
+    "zoneAdded": "{name} added. Name it and set its size on the right.",
+    "undo": "Undo",
+    "redo": "Redo",
+    "draft": "Unpublished changes",
+    "published": "Published",
+    "publish": "Publish",
+    "publishedToast": "Published. Guests now see this plan when they book.",
+    "catalog": {
+      "roundTable": {
+        "label": "Round table",
+        "meta": "2 seats"
+      },
+      "squareTable": {
+        "label": "Square table",
+        "meta": "4 seats"
+      },
+      "longTable": {
+        "label": "Long table",
+        "meta": "6 seats"
+      },
+      "chair": {
+        "label": "Chair",
+        "meta": "Single seat"
+      },
+      "sofa": {
+        "label": "Sofa",
+        "meta": "2.2 m"
+      },
+      "bar": {
+        "label": "Bar counter",
+        "meta": "3 m"
+      },
+      "pendantLamp": {
+        "label": "Pendant lamp",
+        "meta": "Hangs from the ceiling"
+      },
+      "floorLamp": {
+        "label": "Floor lamp",
+        "meta": "1.7 m tall"
+      },
+      "plant": {
+        "label": "Plant",
+        "meta": "In a pot, 1.1 m"
+      },
+      "partition": {
+        "label": "Partition",
+        "meta": "1.4 m high"
+      }
+    },
+    "added": "{item} added in the middle of the room. Drag it into place.",
+    "shortcuts": "Keyboard shortcuts for the selected item",
+    "move": "Move",
+    "turn": "Turn",
+    "remove": "Remove",
+    "roomLayer": "Room",
+    "items": {
+      "table": "Table {label}",
+      "chair": "Chair",
+      "sofa": "Sofa",
+      "bar": "Bar counter",
+      "partition": "Partition",
+      "plant": "Plant",
+      "pendantLamp": "Pendant lamp",
+      "floorLamp": "Floor lamp"
+    },
+    "seats": "{count, plural, one {# seat} other {# seats}}",
+    "deleted": "{item} deleted. Undo brings it back.",
+    "sceneLabel": "3D plan of {zone}",
+    "viewLabel": "View",
+    "view3d": "3D",
+    "viewTop": "From above",
+    "turnLeft": "Turn left",
+    "turnRight": "Turn right",
+    "zoomIn": "Zoom in",
+    "zoomOut": "Zoom out",
+    "fit": "Fit room",
+    "dims": "{width} × {length} m, walls {height} m",
+    "dimsOpen": "{width} × {length} m, open air",
+    "hintEdit": "Drag an item to move it. Drag empty space to turn the view.",
+    "loading": "Loading the 3D plan",
+    "room": {
+      "subtitle": "Room size, floor and walls",
+      "width": "Width, m",
+      "length": "Length, m",
+      "walls": "Walls, m",
+      "floor": "Floor",
+      "floors": {
+        "oak": "Oak planks",
+        "walnut": "Walnut planks",
+        "terrazzo": "Terrazzo",
+        "concrete": "Concrete",
+        "tile": "Checker tile",
+        "carpet": "Carpet"
+      },
+      "wallColor": "Wall color",
+      "custom": "Custom color",
+      "grid": "Show 1 m grid",
+      "snap": "Snap to 10 cm"
+    },
+    "item": {
+      "close": "Close",
+      "tableNumber": "Table number",
+      "shape": "Shape",
+      "shapes": {
+        "round": "Round",
+        "square": "Square",
+        "long": "Long"
+      },
+      "seats": "Seats",
+      "fewer": "One seat fewer",
+      "more": "One seat more",
+      "width": "Width, m",
+      "diameter": "Diameter, m",
+      "depth": "Depth, m",
+      "fromLeft": "From left, m",
+      "fromBack": "From back, m",
+      "turn": "Turn, degrees",
+      "turnLeft": "Turn 15 degrees left",
+      "turnRight": "Turn 15 degrees right",
+      "tableColor": "Table color",
+      "shadeColor": "Shade color",
+      "leafColor": "Leaf color",
+      "color": "Color",
+      "chairColor": "Chair color",
+      "custom": "Custom color",
+      "bookable": "Guests can pick this table when they book online",
+      "bookableShort": "Bookable online",
+      "staffOnly": "Staff seating only",
+      "decor": "Decor, not bookable",
+      "light": "Light",
+      "lights": {
+        "warm": "Warm",
+        "neutral": "Neutral",
+        "cool": "Cool"
+      },
+      "duplicate": "Duplicate",
+      "delete": "Delete",
+      "turnShort": "Turn",
+      "moreSettings": "More settings",
+      "moreTable": "Size, exact position, colors",
+      "moreDecor": "Size and exact position"
+    },
+    "subtitle": "{name}, {zones, plural, one {# zone} other {# zones}}, {tables, plural, one {# table} other {# tables}}, {seats, plural, one {# seat} other {# seats}}",
+    "library": "Library",
+    "addItems": "Add items",
+    "inThisZone": "In this zone",
+    "addHint": "Click an item to put it in the middle of {zone}, then drag it into place.",
+    "groups": {
+      "tables": "Tables",
+      "seating": "Seating",
+      "barWalls": "Bar and walls",
+      "lighting": "Lighting",
+      "decor": "Decor"
+    },
+    "hideLibrary": "Hide library",
+    "hideDetails": "Hide details",
+    "details": "Details",
+    "focus": "Hide panels, focus on the plan",
+    "unfocus": "Show panels",
+    "panelLabel": "Panel",
+    "summaryTab": "Summary",
+    "roomTab": "Room",
+    "backToSummary": "Back to summary",
+    "zoneName": "Zone name",
+    "cameraLabel": "Camera",
+    "summary": {
+      "tables": "Tables",
+      "seats": "Seats",
+      "zones": "Zones",
+      "checklist": "Checklist",
+      "allGood": "All good",
+      "toFix": "{count, plural, one {# thing} other {# things}} to fix",
+      "tight": "{zone}: tables {a} and {b} leave only {cm} cm to walk between",
+      "overlap": "{zone}: tables {a} and {b} overlap",
+      "roomOk": "Every table has room to walk around it",
+      "labelsBad": "Some tables have no number or share one",
+      "labelsOk": "Every table has its own number",
+      "emptyBad": "No tables yet in {names}",
+      "emptyOk": "Every zone has tables",
+      "unpublished": "Changes are not published yet",
+      "publishedOk": "Guests see the latest plan",
+      "problem": "Problem",
+      "done": "Done",
+      "show": "Show",
+      "open": "Open",
+      "zoneMeta": "{tables, plural, one {# table} other {# tables}}, {lamps, plural, one {# lamp} other {# lamps}}, {other, plural, one {# other item} other {# other items}}",
+      "sizesTitle": "Table sizes",
+      "sizeNote": "Most tables seat {size} guests",
+      "noTables": "No tables yet",
+      "sizes": {
+        "two": "2 seats",
+        "four": "3–4 seats",
+        "six": "5–6 seats",
+        "large": "7+ seats"
+      },
+      "sizeShort": {
+        "two": "2",
+        "four": "3–4",
+        "six": "5–6",
+        "large": "7 or more"
+      },
+      "tableCount": "{count, plural, one {# table} other {# tables}}",
+      "onlineTitle": "Online booking",
+      "online": "Guests can pick <b>{tables}</b> of {total} tables, {seats, plural, one {# seat} other {# seats}}",
+      "onlineNote": "Staff seat guests at the other tables. Change it per table."
+    },
+    "empty": {
+      "title": "Set up your venue",
+      "body": "Answer four short questions and we draw your rooms and tables. You can change everything afterwards.",
+      "start": "Start setup",
+      "sample": "Use the sample layout"
+    },
+    "setup": {
+      "title": "Set up your venue",
+      "later": "Finish later",
+      "stepsLabel": "Setup steps",
+      "step": "Step {n}",
+      "stepOf": "Step {n} of 4",
+      "steps": {
+        "restaurant": "Restaurant",
+        "zones": "Zones",
+        "rooms": "Room sizes",
+        "tables": "Tables"
+      },
+      "back": "Back",
+      "continue": "Continue",
+      "create": "Create venue",
+      "nameTitle": "What is your restaurant called?",
+      "nameBody": "Guests see this name when they book. You can change it later.",
+      "name": "Restaurant name",
+      "placeLabel": "Kind of place",
+      "places": {
+        "cafe": {
+          "label": "Cafe",
+          "meta": "Small tables, quick visits"
+        },
+        "restaurant": {
+          "label": "Restaurant",
+          "meta": "Mixed tables, lunch and dinner"
+        },
+        "banquet": {
+          "label": "Banquet hall",
+          "meta": "Long tables, events and parties"
+        }
+      },
+      "zonesTitle": "Which areas do guests sit in?",
+      "zonesBody": "Each area becomes a zone with its own plan. Pick at least one.",
+      "zoneMeta": {
+        "hall": "Indoor seating, the heart of the place",
+        "terrace": "Open air, often seasonal",
+        "vip": "Private room for groups and events",
+        "bar": "High tables and seats at the counter"
+      },
+      "zonesMore": "Need another area, like a second floor? Add it later in the editor with Add zone.",
+      "roomsTitle": "How big is each area?",
+      "roomsBody": "Measure wall to wall. Round numbers are fine; you can fine-tune later.",
+      "zonePick": "Zone",
+      "walls": "Walls",
+      "indoor": "Indoor, 3 m walls",
+      "openAir": "Open air",
+      "tablesTitle": "Add your tables",
+      "tablesBody": "Tell us how many of each. We lay them out in rows; drag them anywhere in the editor.",
+      "types": {
+        "two": {
+          "label": "Round table for 2",
+          "meta": "80 cm across"
+        },
+        "four": {
+          "label": "Square table for 4",
+          "meta": "90 × 90 cm"
+        },
+        "six": {
+          "label": "Long table for 6",
+          "meta": "180 × 90 cm"
+        }
+      },
+      "fewer": "One fewer: {type}",
+      "more": "One more: {type}",
+      "overflow": "Only {placed} of {wanted} tables fit in {width} × {length} m with room to walk. Make the room bigger or remove some tables.",
+      "preview": "Preview",
+      "guestView": "What guests see",
+      "bookingPage": "Booking page",
+      "bookAt": "Book a table at",
+      "chooseTime": "Choose a time",
+      "yourZones": "Your zones",
+      "zoneCount": "{count, plural, one {# zone} other {# zones}}",
+      "tablesSeats": "{tables, plural, one {# table} other {# tables}}, {seats, plural, one {# seat} other {# seats}}",
+      "noteName": "Your name and the kind of place appear at the top of the booking page.",
+      "noteZones": "Sizes are rough for now. You set them in the next step.",
+      "noteRoom": "Drawn to scale. A dashed outline marks an open-air zone.",
+      "noteTables": "Shaded rings show where chairs go. Everything stays editable.",
+      "planLabel": "Plan of {zone}, drawn to scale"
+    },
+    "moreItems": "More items",
+    "fewerItems": "Fewer items",
+    "moreItemsMeta": "Seating, bar, walls, lighting, decor",
+    "otherItems": "Other items",
+    "otherItemsMeta": "{count, plural, one {# item} other {# items}}: seating, lighting, decor",
+    "keys": {
+      "all": "All keys",
+      "title": "Mouse and keyboard",
+      "body": "Keys work anywhere on this page, except while you type in a field",
+      "close": "Close",
+      "mouse": "Mouse",
+      "keyboard": "Keyboard",
+      "pan": "Move the view",
+      "panMouse": "Move the view",
+      "flyTo": "Fly to an item, or on empty floor fit the room",
+      "deselectClick": "Click empty floor to deselect",
+      "move": "Move the selected item 10 cm",
+      "moveFar": "Move it 1 m",
+      "remove": "Delete the selected item",
+      "deselect": "Deselect",
+      "turnCamera": "Turn the view",
+      "zoom": "Zoom",
+      "undo": "Undo",
+      "redo": "Redo",
+      "panels": "Hide or show the side panels",
+      "focusMode": "Focus mode",
+      "names": {
+        "space": "Space",
+        "drag": "drag",
+        "rightDrag": "right drag",
+        "middleDrag": "middle drag",
+        "doubleClick": "double-click",
+        "click": "click"
+      }
+    }
+  },
+  "settings": {
+    "open": "Open settings",
+    "role": "Manager",
+    "language": "Language",
+    "signOut": "Sign out",
+    "all": "Settings",
+    "allMeta": "Account, team, preferences",
+    "page": {
+      "title": "Settings",
+      "subtitle": "Your account, your team and how ubook looks and talks to you",
+      "sections": "Settings sections",
+      "account": "Account",
+      "accountMeta": "Profile, password, devices",
+      "team": "Team and roles",
+      "teamMeta": "{count, plural, one {# person} other {# people}}",
+      "prefs": "Preferences",
+      "prefsMeta": "Language, theme, alerts",
+      "profile": "Profile",
+      "profileBody": "Your team sees this name next to bookings you change",
+      "fullName": "Full name",
+      "phone": "Phone",
+      "email": "Email",
+      "password": "Password",
+      "passwordBody": "Change it if someone else may know it",
+      "changePassword": "Change password",
+      "currentPassword": "Current password",
+      "newPassword": "New password",
+      "newHint": "At least 8 characters",
+      "repeatPassword": "Repeat new password",
+      "updatePassword": "Update password",
+      "cancel": "Cancel",
+      "invite": "Invite someone",
+      "inviteBody": "They get an email with a link to join",
+      "role": "Role",
+      "sendInvite": "Send invite",
+      "inviteBad": "Enter an email address like name@example.com",
+      "invited": "Invite sent to {email}",
+      "teamTitle": "Team",
+      "you": "(you)",
+      "invitedStatus": "Invited, not joined yet",
+      "roleFor": "Role for {name}",
+      "roleChanged": "{name} is now {role}",
+      "rolesTitle": "What each role can do",
+      "roles": {
+        "manager": "Manager",
+        "host": "Host",
+        "waiter": "Waiter"
+      },
+      "roleText": {
+        "manager": "Everything: venue plan, analytics, team and settings",
+        "host": "Takes bookings, seats guests, sees the floor plan",
+        "waiter": "Sees today's tables and who sits where"
+      },
+      "look": "Language and look",
+      "lookBody": "Only for you. Guests choose their own language",
+      "notifications": "Notifications",
+      "notificationsBody": "Sent to {email}",
+      "notes": {
+        "booking": {
+          "label": "New booking",
+          "meta": "As soon as a guest books online"
+        },
+        "cancel": {
+          "label": "Cancellation",
+          "meta": "When a guest cancels or moves a booking"
+        },
+        "noshow": {
+          "label": "No-show",
+          "meta": "When a booked table stays empty 20 minutes after the time"
+        },
+        "daily": {
+          "label": "Morning summary",
+          "meta": "Today's bookings and guests at 9:00"
+        }
+      },
+      "formats": "Numbers and dates",
+      "formatsBody": "How money, times and calendars show up across the dashboard",
+      "money": "Money",
+      "short": "Short",
+      "full": "Full",
+      "time": "Time",
+      "h24": "24-hour",
+      "h12": "12-hour",
+      "date": "Date",
+      "dayFirst": "Day first",
+      "monthFirst": "Month first",
+      "week": "Week starts on",
+      "monday": "Monday",
+      "sunday": "Sunday",
+      "unsaved": "Unsaved changes",
+      "discard": "Discard",
+      "save": "Save",
+      "saved": "Settings saved",
+      "sample": "Sample team until accounts are connected"
+    }
+  }
+}

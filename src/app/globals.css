@@ -1,0 +1,595 @@
+/* Hallmark · shape: kept · genre: modern-minimal · theme: Coral (deal 1/3, seed restaurant-manager-sign-in-screen-d240·da79fb5e·2026-12-04·r0) · redesign: restyle · job: sign in · palette: mono, colour only in the characters and statuses · faces: Onest, Geist Mono (Cyrillic; General Sans has none)
+ * hero: kept · nav: none (sign-in screen) · footer: none (sign-in screen) · imagery: the product's own characters · signature: the four characters that watch the form
+ * axes: light/grotesk-sans/warm · posture: restrained · contrast: pass · fold: pass · v2.0.0 */
+/* Hallmark · pre-emit critique: P2 H2 E2 S2 R2 V2 · weakest: E, the characters are drawn SVG; kept because they are the product's mascots and the user asked to keep them */
+/* Hallmark · waive 80 · four flat SVG characters with faces, owner-approved · the characters are the product's own mascots and watch the sign-in form */
+/* Hallmark · waive 81 · the illustration svg is the drawn characters, not an empty wash · the sign-in characters fill it once the splash ends */
+/* Hallmark · waive 85 · the one form signs a manager in, it is not a mailing list · a sign-in screen ends on its sign-in form */
+/* Hallmark · dismissed 41 · --ink is the block character's body and --face its pupils; they share a value only in light mode and never sit as text on each other */
+/* Hallmark · dismissed F18 · the label and face data-slot names are shadcn and character hooks, not picture slots */
+@import "tailwindcss";
+@import "@heroui/styles";
+@import "tw-animate-css";
+@import "shadcn/tailwind.css";
+
+/* The theme toggle writes the resolved theme to <html data-theme>; a script in
+   <head> sets it before the first paint (see src/lib/theme.ts). */
+@custom-variant dark (&:where([data-theme="dark"], [data-theme="dark"] *));
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-brand: var(--brand);
+  --color-brand-foreground: var(--brand-foreground);
+  --color-ink: var(--ink);
+  --color-arch: var(--arch);
+  --color-face: var(--face);
+  --color-sclera: var(--sclera);
+  --color-periwinkle: var(--periwinkle);
+  --color-sky: var(--sky);
+  --color-sage: var(--sage);
+  --color-success: var(--success);
+  --color-warning: var(--warning);
+  --color-caution: var(--caution);
+  --color-series: var(--series);
+  --color-series-quiet: var(--series-quiet);
+  --color-booked: var(--booked);
+  --color-stage: var(--stage);
+  --font-sans: var(--font-onest);
+  --font-mono: var(--font-geist-mono);
+  --font-heading: var(--font-sans);
+  --color-sidebar-ring: var(--sidebar-ring);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+  --color-sidebar-primary: var(--sidebar-primary);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar: var(--sidebar);
+  --color-chart-5: var(--chart-5);
+  --color-chart-4: var(--chart-4);
+  --color-chart-3: var(--chart-3);
+  --color-chart-2: var(--chart-2);
+  --color-chart-1: var(--chart-1);
+  --color-ring: var(--ring);
+  --color-input: var(--input);
+  --color-border: var(--border);
+  --color-destructive: var(--destructive);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-accent: var(--accent);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-muted: var(--muted);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-secondary: var(--secondary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-primary: var(--primary);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-popover: var(--popover);
+  --color-card-foreground: var(--card-foreground);
+  --color-card: var(--card);
+  --radius-sm: calc(var(--radius) * 0.6);
+  --radius-md: calc(var(--radius) * 0.8);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) * 1.4);
+  --radius-2xl: calc(var(--radius) * 1.8);
+  --radius-3xl: calc(var(--radius) * 2.2);
+  --radius-4xl: calc(var(--radius) * 2.6);
+  /* Paper objects lit from the top left, casting down and to the right. */
+  --shadow-sheet:
+    inset 0 1px 0 color-mix(in oklab, var(--lit) 70%, transparent),
+    0 0 0 0.5px color-mix(in oklab, var(--shade) 22%, transparent),
+    18px 24px 60px -30px color-mix(in oklab, var(--shade) 45%, transparent);
+  --shadow-press:
+    inset 0 1px 0 color-mix(in oklab, var(--lit) 14%, transparent),
+    6px 5px 10px -6px color-mix(in oklab, var(--shade) 45%, transparent);
+  --shadow-lift:
+    inset 0 1px 0 color-mix(in oklab, var(--lit) 14%, transparent),
+    12px 10px 18px -8px color-mix(in oklab, var(--shade) 45%, transparent);
+  --shadow-groove:
+    inset 1px 1.5px 2px color-mix(in oklab, var(--shade) 16%, transparent),
+    inset -1px -1px 0 color-mix(in oklab, var(--lit) 60%, transparent);
+  --tracking-display: -0.03em;
+}
+
+/* Coral, kept to ink: warm grey paper, cotton cards, ink controls. Colour
+   lives only in the characters (--arch, --ink, --periwinkle, --sage) and in
+   statuses (--destructive, --success). */
+:root {
+  color-scheme: light;
+  --background: #f8f4f1;
+  --foreground: #1d1614;
+  --card: #fdfbf8;
+  --card-foreground: #1d1614;
+  --popover: #fdfbf8;
+  --popover-foreground: #1d1614;
+  --primary: #1d1614;
+  --primary-foreground: #fdfbf8;
+  --secondary: #e8e1dd;
+  --secondary-foreground: #312926;
+  --muted: #f0ebe7;
+  --muted-foreground: #615955;
+  --accent: #e8e1dd;
+  --accent-foreground: #1d1614;
+  --destructive: #be2323;
+  --border: #d9d3cf;
+  --input: #615955;
+  --ring: #1d1614;
+  --chart-1: #2b4a9a;
+  --chart-2: #7f98e6;
+  --chart-3: #7fb8a6;
+  --chart-4: #b7cdf0;
+  --chart-5: #8a93a6;
+  --radius: 0.5rem;
+  --sidebar: var(--card);
+  --sidebar-foreground: var(--card-foreground);
+  --sidebar-primary: var(--primary);
+  --sidebar-primary-foreground: var(--primary-foreground);
+  --sidebar-accent: var(--accent);
+  --sidebar-accent-foreground: var(--accent-foreground);
+  --sidebar-border: var(--border);
+  --sidebar-ring: var(--ring);
+  --arch: #2b4a9a;
+  --ink: #1d1614;
+  --face: #1d1614;
+  --sclera: #fdfbf8;
+  --periwinkle: #7f98e6;
+  --sky: #b7cdf0;
+  --sage: #7fb8a6;
+  --success: #21763c;
+  --warning: #8a5300;
+  /* Amber for fills (bars, swatches); --warning is the darker one for text. */
+  --caution: #e0a030;
+  /* Dashboard: one chart series, its quiet neighbours, booked tables, the 3D stage. */
+  --series: #3b5bb5;
+  --series-quiet: #8f8782;
+  --booked: #2b4a9a;
+  --stage: #ebe5e0;
+  --brand: #1f1917;
+  --brand-foreground: #f6f3ef;
+  --shade: #402e25;
+  --lit: #ffffff;
+}
+
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --background: #120e0c;
+  --foreground: #f1eeea;
+  --card: #1b1614;
+  --card-foreground: #f1eeea;
+  --popover: #1b1614;
+  --popover-foreground: #f1eeea;
+  --primary: #f1eeea;
+  --primary-foreground: #120e0c;
+  --secondary: #2a2522;
+  --secondary-foreground: #f1eeea;
+  --muted: #221d1a;
+  --muted-foreground: #aba39e;
+  --accent: #2a2522;
+  --accent-foreground: #f1eeea;
+  --destructive: #f47c70;
+  --border: #322c29;
+  --input: #8c847f;
+  --ring: #f1eeea;
+  --arch: #b7cdf0;
+  --ink: #534b48;
+  --face: #1d1614;
+  --sclera: #fdfbf8;
+  --success: #69c27e;
+  --warning: #e0a44a;
+  --caution: #e0a44a;
+  --series: #6f8fd6;
+  --series-quiet: #6f6763;
+  --booked: #8fb0ea;
+  --stage: #0d0a09;
+  --brand: #1f1917;
+  --brand-foreground: #f6f3ef;
+  --shade: #010000;
+  --lit: #3a3330;
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+  body {
+    @apply bg-background text-foreground;
+    overflow-x: clip;
+    -webkit-tap-highlight-color: transparent;
+    caret-color: var(--foreground);
+  }
+  html {
+    @apply font-sans;
+    overflow-x: clip;
+    text-size-adjust: 100%;
+    scrollbar-color: var(--muted-foreground) var(--background);
+  }
+  ::selection {
+    background: var(--foreground);
+    color: var(--background);
+  }
+  :focus-visible {
+    outline: 2px solid var(--ring);
+    outline-offset: 2px;
+  }
+  button,
+  a {
+    touch-action: manipulation;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+/* Login page: startup splash, character entrance and idle blink. */
+@theme {
+  --animate-blink: blink 5s infinite;
+  --animate-enter-rise: enter-rise 0.55s cubic-bezier(0.34, 1.45, 0.64, 1) both;
+  --animate-enter-drop: enter-drop 0.6s cubic-bezier(0.34, 1.3, 0.64, 1) both;
+  --animate-splash-out: splash-out 1.7s ease-in both;
+  --animate-splash-look: splash-look 1.7s ease-in-out both;
+  --animate-splash-eye-left: splash-eye-left 1.7s ease-out both;
+  --animate-splash-eye-right: splash-eye-right 1.7s ease-out both;
+
+  /* Up from behind the ground line, tumbling upright with a small overshoot. */
+  @keyframes enter-rise {
+    from {
+      transform: translateY(105%) rotate(-14deg);
+    }
+    to {
+      transform: translateY(0) rotate(0);
+    }
+  }
+
+  /* Falls in from above, spinning upright as it lands. It waits unseen:
+     above the drawing is still on screen, so it starts transparent. */
+  @keyframes enter-drop {
+    from {
+      transform: translateY(-180%) rotate(-25deg);
+      opacity: 0;
+    }
+    30% {
+      opacity: 1;
+    }
+    to {
+      transform: translateY(0) rotate(0);
+    }
+  }
+
+  @keyframes blink {
+    0%,
+    94%,
+    100% {
+      transform: scaleY(1);
+    }
+    97% {
+      transform: scaleY(0.1);
+    }
+  }
+
+  /* Splash: holds, then fades out and stops catching anything. */
+  @keyframes splash-out {
+    0%,
+    78% {
+      opacity: 1;
+      visibility: visible;
+    }
+    100% {
+      opacity: 0;
+      visibility: hidden;
+    }
+  }
+
+  /* Splash eyes as a pair: pop in, look left, look right, blink, settle. */
+  @keyframes splash-look {
+    0% {
+      transform: scale(0);
+    }
+    12% {
+      transform: scale(1);
+    }
+    32%,
+    42% {
+      transform: translateX(-28px);
+    }
+    54%,
+    60% {
+      transform: translateX(28px);
+    }
+    64% {
+      transform: translateX(28px) scaleY(0.1);
+    }
+    68% {
+      transform: translateX(28px) scaleY(1);
+    }
+    78%,
+    100% {
+      transform: translateX(0);
+    }
+  }
+
+  /* One dot splits into two eyes. */
+  @keyframes splash-eye-left {
+    0%,
+    14% {
+      transform: translateX(22px);
+    }
+    28%,
+    100% {
+      transform: translateX(0);
+    }
+  }
+
+  @keyframes splash-eye-right {
+    0%,
+    14% {
+      transform: translateX(-22px);
+    }
+    28%,
+    100% {
+      transform: translateX(0);
+    }
+  }
+}
+
+/* Theme switch (see theme-store.ts): the default cross-fade is off. Turning
+   light is a sunrise: the light page grows as a sun from the middle of the
+   bottom edge until it covers the screen. Turning dark plays it backwards:
+   the light page sits on top and sets into the bottom edge. Pure CSS, so the
+   sun is already in place on the transition's first frame (no white flash).
+   --sun-radius, set by theme-store.ts, reaches the far top corners. */
+/* HeroUI sets view-transition-name: none on :root; name it back only while a
+   theme switch runs. */
+:root[data-transition] {
+  view-transition-name: root;
+}
+::view-transition-old(root),
+::view-transition-new(root) {
+  animation: none;
+  mix-blend-mode: normal;
+}
+[data-transition="sunrise"]::view-transition-new(root) {
+  animation: theme-sunrise 1200ms cubic-bezier(0.33, 0, 0.25, 1) both;
+}
+[data-transition="sunset"]::view-transition-old(root) {
+  z-index: 2;
+  animation: theme-sunrise 1200ms cubic-bezier(0.33, 0, 0.25, 1) reverse both;
+}
+@keyframes theme-sunrise {
+  from {
+    clip-path: circle(0 at 50% 100%);
+  }
+  to {
+    clip-path: circle(var(--sun-radius, 150vmax) at 50% 100%);
+  }
+}
+
+/* Toggle icons: the sun always shows its rays; the chosen sun rises over its
+   horizon and its rays stretch out. The chosen moon swings up. */
+[data-theme-option] [data-part="sun"] {
+  transform: translateY(3px);
+  transition: transform 600ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+[data-theme-option] [data-part="rays"] {
+  transform: translateY(3px) scale(0.75);
+  transform-origin: 12px 15px;
+  transition: transform 600ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+[data-theme-option] [data-part="moon"],
+[data-theme-option] [data-part="star"] {
+  transform-origin: 12px 12px;
+  transition:
+    transform 600ms cubic-bezier(0.16, 1, 0.3, 1),
+    opacity 300ms ease-out;
+}
+[data-theme-option] [data-part="moon"] {
+  transform: rotate(-25deg) translateY(2px);
+}
+[data-theme-option] [data-part="star"] {
+  opacity: 0;
+}
+[data-theme-option]:has(:checked) [data-part="sun"],
+[data-theme-option]:hover [data-part="sun"] {
+  transform: translateY(0);
+}
+[data-theme-option]:hover [data-part="rays"] {
+  transform: translateY(0) scale(0.85);
+}
+[data-theme-option]:has(:checked) [data-part="rays"] {
+  transform: translateY(0) scale(1);
+  transition-delay: 150ms;
+}
+[data-theme-option]:has(:checked) [data-part="moon"],
+[data-theme-option]:hover [data-part="moon"] {
+  transform: rotate(0) translateY(0);
+}
+[data-theme-option]:has(:checked) [data-part="star"] {
+  opacity: 1;
+}
+
+/* A keycap for keyboard shortcut hints. */
+@layer components {
+  .kbd {
+    display: inline-grid;
+    place-items: center;
+    min-width: 20px;
+    height: 20px;
+    padding: 0 4px;
+    border-radius: 4px;
+    background: var(--card);
+    box-shadow:
+      inset 0 0 0 1px var(--border),
+      0 1px 0 var(--border);
+    font:
+      500 11px var(--font-geist-mono),
+      ui-monospace,
+      monospace;
+    color: var(--foreground);
+  }
+}
+
+/*
+ * Icon motion. An icon with data-anim plays its movement once when the
+ * button or link around it is hovered or focused, and shrinks a little
+ * while pressed. The movement matches the thing: lamps swing, plants
+ * sway, turn buttons turn. Reduced motion stops all of it (rule above).
+ */
+@layer components {
+  [data-anim] {
+    transform-origin: 50% 50%;
+    transition: scale 0.12s ease-out;
+  }
+  [data-anim="swing"] {
+    transform-origin: 50% 0;
+  }
+  [data-anim="sway"],
+  [data-anim="grow"] {
+    transform-origin: 50% 100%;
+  }
+  :is(button, a, label, [role^="menuitem"]):is(:hover, :focus-visible, [data-highlighted]) [data-anim] {
+    animation-duration: 0.5s;
+    animation-timing-function: var(--ease-spring);
+  }
+  :is(button, a, label, [role^="menuitem"]):is(:hover, :focus-visible, [data-highlighted]) [data-anim="bob"] {
+    animation-name: icon-bob;
+  }
+  :is(button, a, label, [role^="menuitem"]):is(:hover, :focus-visible, [data-highlighted]) [data-anim="squish"] {
+    animation-name: icon-squish;
+  }
+  :is(button, a, label, [role^="menuitem"]):is(:hover, :focus-visible, [data-highlighted]) [data-anim="slide"] {
+    animation-name: icon-slide;
+  }
+  :is(button, a, label, [role^="menuitem"]):is(:hover, :focus-visible, [data-highlighted]) [data-anim="swing"] {
+    animation-name: icon-swing;
+    animation-duration: 0.8s;
+  }
+  :is(button, a, label, [role^="menuitem"]):is(:hover, :focus-visible, [data-highlighted]) [data-anim="sway"] {
+    animation-name: icon-sway;
+    animation-duration: 0.7s;
+  }
+  :is(button, a, label, [role^="menuitem"]):is(:hover, :focus-visible, [data-highlighted]) [data-anim="fold"] {
+    animation-name: icon-fold;
+  }
+  :is(button, a, label, [role^="menuitem"]):is(:hover, :focus-visible, [data-highlighted]) [data-anim="spin"] {
+    animation-name: icon-spin;
+  }
+  :is(button, a, label, [role^="menuitem"]):is(:hover, :focus-visible, [data-highlighted]) [data-anim="grow"] {
+    animation-name: icon-grow;
+  }
+  :is(button, a, label, [role^="menuitem"]):is(:hover, :focus-visible, [data-highlighted]) [data-anim="turn-left"] {
+    animation-name: icon-turn-left;
+  }
+  :is(button, a, label, [role^="menuitem"]):is(:hover, :focus-visible, [data-highlighted]) [data-anim="turn-right"] {
+    animation-name: icon-turn-right;
+  }
+  :is(button, a, label, [role^="menuitem"]):is(:hover, :focus-visible, [data-highlighted]) [data-anim="zoom-in"] {
+    animation-name: icon-zoom-in;
+  }
+  :is(button, a, label, [role^="menuitem"]):is(:hover, :focus-visible, [data-highlighted]) [data-anim="zoom-out"] {
+    animation-name: icon-zoom-out;
+  }
+  :is(button, a, label, [role^="menuitem"]):is(:hover, :focus-visible, [data-highlighted]) [data-anim="nudge-left"] {
+    animation-name: icon-nudge-left;
+  }
+  :is(button, a, label, [role^="menuitem"]):is(:hover, :focus-visible, [data-highlighted]) [data-anim="nudge-right"] {
+    animation-name: icon-nudge-right;
+  }
+  :is(button, a, label, [role^="menuitem"]):is(:hover, :focus-visible, [data-highlighted]) [data-anim="sun"] {
+    animation-name: icon-sun;
+  }
+  :is(button, a, label, [role^="menuitem"]):is(:hover, :focus-visible, [data-highlighted]) [data-anim="moon"] {
+    animation-name: icon-moon;
+  }
+  :is(button, a, label, [role^="menuitem"]):active:not(:disabled) [data-anim] {
+    scale: 0.86;
+  }
+
+  /* Panels and pieces that appear: a short slide from where they come from. */
+  .enter-fade {
+    animation: enter-fade 0.22s var(--ease-spring) both;
+  }
+  .enter-left {
+    animation: enter-left 0.24s var(--ease-spring) both;
+  }
+  .enter-right {
+    animation: enter-right 0.24s var(--ease-spring) both;
+  }
+  .enter-pop {
+    animation: enter-pop 0.18s var(--ease-spring) both;
+  }
+}
+
+:root {
+  --ease-spring: cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+
+@keyframes icon-bob {
+  40% { transform: translateY(-3px); }
+  70% { transform: translateY(1px); }
+}
+@keyframes icon-squish {
+  40% { transform: scale(1.1, 0.84); }
+  70% { transform: scale(0.95, 1.05); }
+}
+@keyframes icon-slide {
+  50% { transform: translateX(3px); }
+}
+@keyframes icon-swing {
+  30% { transform: rotate(14deg); }
+  60% { transform: rotate(-9deg); }
+  85% { transform: rotate(4deg); }
+}
+@keyframes icon-sway {
+  35% { transform: rotate(-9deg); }
+  70% { transform: rotate(5deg); }
+}
+@keyframes icon-fold {
+  50% { transform: scaleX(0.78); }
+}
+@keyframes icon-spin {
+  to { transform: rotate(90deg); }
+}
+@keyframes icon-grow {
+  from { transform: scaleY(0.55); }
+}
+@keyframes icon-turn-left {
+  50% { transform: rotate(-40deg); }
+}
+@keyframes icon-turn-right {
+  50% { transform: rotate(40deg); }
+}
+@keyframes icon-zoom-in {
+  50% { transform: scale(1.22); }
+}
+@keyframes icon-zoom-out {
+  50% { transform: scale(0.8); }
+}
+@keyframes icon-nudge-left {
+  50% { transform: translateX(-3px); }
+}
+@keyframes icon-nudge-right {
+  50% { transform: translateX(3px); }
+}
+@keyframes icon-sun {
+  to { transform: rotate(45deg); }
+}
+@keyframes icon-moon {
+  50% { transform: rotate(-18deg); }
+}
+@keyframes enter-fade {
+  from { opacity: 0; transform: translateY(6px); }
+}
+@keyframes enter-left {
+  from { opacity: 0; transform: translateX(-16px); }
+}
+@keyframes enter-right {
+  from { opacity: 0; transform: translateX(16px); }
+}
+@keyframes enter-pop {
+  from { opacity: 0; transform: scale(0.96) translateY(6px); }
+}
